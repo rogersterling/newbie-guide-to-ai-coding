@@ -1,0 +1,13 @@
+{
+  "name": "ai-coding-practice-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A tiny static site for the hosting lesson.",
+  "scripts": {
+    "dev": "wrangler pages dev public",
+    "deploy": "wrangler pages deploy public"
+  },
+  "devDependencies": {
+    "wrangler": "latest"
+  }
+}

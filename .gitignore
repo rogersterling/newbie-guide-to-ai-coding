@@ -1,0 +1,6 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+practice-site/node_modules/
+practice-site/.wrangler/
